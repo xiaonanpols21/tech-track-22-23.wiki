@@ -48,3 +48,6 @@ fetch('https://spotify23.p.rapidapi.com/artist_overview/?id=3Nrfpe0tUJi4K4DXYWgM
 	.catch(err => console.error(err));
 ```
 
+![data-1](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/data-1.png)
+
+![data-2](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/data-1.png)
