@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/xiaonanpols21/tech-track-22-23/wiki/public-dataset)
+* [Ideas & Concept](https://github.com/xiaonanpols21/tech-track-22-23/wiki/concept)
 
 ## Data
 * [Public dataset](https://github.com/xiaonanpols21/tech-track-22-23/wiki/public-dataset)
