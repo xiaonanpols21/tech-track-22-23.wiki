@@ -18,5 +18,5 @@ Bronnen:
 * [Wpdatatables](https://wpdatatables.com/interactive-data-visualization/)
 * [Datapine](https://www.datapine.com/blog/best-data-visualizations/)
 * [Tableu](https://www.tableau.com/learn/articles/interactive-map-and-data-visualization-examples)
-* Datalion](https://datalion.com/the-five-most-creative-music-visualizations/)
+* [Datalion](https://datalion.com/the-five-most-creative-music-visualizations/)
 
