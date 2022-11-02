@@ -18,7 +18,33 @@ Ik had op [Github]( https://github.com/public-apis/public-apis) gekeken naar ope
 
 **Shopping**
 
+nvt
+
 Op Github van de openbare API’s heb ik de onderwerpen bekeken en de API’s gecheckt. De API’s die voor mij goed lijken is bij elk onderwerp neergezet. Op dit moment lukt het nog niet om de API te laten werken. De API van Kpop lukt wel maar dan krijg je alleen 1 member i.p.v meerdere members. 
 
 Na het proberen van de API’s hierboven heb ik denk ik eindelijk een goede API gevonden. Ik ga de API gebruiken van [Spotify]( https://rapidapi.com/Glavier/api/spotify23/) die gemaakt is op Rapid API. 
+
+Ik heb nu een dataset met de Spotify API waarbij de Albums van de arties wordt weergegeven. En een overview van de artiest.
+
+```js
+const options = {
+	method: 'GET',
+	headers: {
+		'X-RapidAPI-Key': 'c20e05d39emsh51bf7509082730ep146d0cjsn622276aaec1a',
+		'X-RapidAPI-Host': 'spotify23.p.rapidapi.com'
+	}
+};
+
+// Album
+fetch('https://spotify23.p.rapidapi.com/artist_albums/?id=3Nrfpe0tUJi4K4DXYWgMUX&offset=0&limit=100', options)
+	.then(response => response.json())
+	.then(response => console.log(response))
+	.catch(err => console.error(err));
+
+// Overview
+fetch('https://spotify23.p.rapidapi.com/artist_overview/?id=3Nrfpe0tUJi4K4DXYWgMUX', options)
+	.then(response => response.json())
+	.then(response => console.log(response))
+	.catch(err => console.error(err));
+```
 
