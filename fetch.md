@@ -30,15 +30,15 @@ fetch('https://spotify23.p.rapidapi.com/artist_overview/?id=3Nrfpe0tUJi4K4DXYWgM
 
 Albums:
 
-•	Albums name
-•	Albums year
-•	Albums tracks
+- Albums name
+- Albums year
+- Albums tracks
 
 Artiest:
 
-•	Profile name
-•	Profile playlist
-•	Stats followers
-•	Stats monthly listeners
-•	Stats top citisens
-•	Visuals Gallery
+- Profile name
+- Profile playlist
+- Stats followers
+- Stats monthly listeners
+- Stats top citisens
+- Visuals Gallery
