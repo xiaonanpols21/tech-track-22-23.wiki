@@ -1,35 +1,25 @@
-# Visualisaiton
+# Public dataset
 
-## Visualisation 
+Ik had op [Github]( https://github.com/public-apis/public-apis) gekeken naar openbare API’s. Er waren 3 onderwerpen die mij interessant leken. Daaruit heb ik gekeken naar verschillende API’s voor dat onderwerp (Niet alle API’s komen vanuit de Github Readme).
 
-[Pinterest:]( https://nl.pinterest.com/xiaonanpols21/tech-track/)
+**Music**
 
-![vis-1](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/vis-1.png)
+- JioSaavn
+- Last.fm
+- Spotify Web API
+- [Kpop]( https://rapidapi.com/thunderapi-thunderapi-default/api/k-pop)
+- [Face match]( https://rapidapi.com/c9dong/api/face-match/)
+- [Top 12 Music web API](https://www.programmableweb.com/news/12-top-music-apis-2021/brief/2021/07/09)
+- [Rapid Music API’s] (https://rapidapi.com/search/music)
 
-![vis-2](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/vis-2.png)
+**Food and drinks**
 
-## Metodes
+-	Open Food facts
 
-Ideeën voor interactie:
+**Shopping**
 
-**Scroll / Storytell**
+nvt
 
-Hoe meer je gaat scrollen hoe dieper je in en verhaal komt over het onderwerp met de data. 
-Als je scrolt, worden acties getriggerd en komt er bijvoorbeeld een pop-up/overlay. 
+Op Github van de openbare API’s heb ik de onderwerpen bekeken en de API’s gecheckt. De API’s die voor mij goed lijken is bij elk onderwerp neergezet. Op dit moment lukt het nog niet om de API te laten werken. De API van Kpop lukt wel maar dan krijg je alleen 1 member i.p.v meerdere members. 
 
-Voorbeeld: [South China Morning Post]( https://multimedia.scmp.com/infographics/culture/article/3183200/bamboo-scaffolding/index.html)
-
-**Kaart**
-
-Er zijn veel mogelijkheden met een kaart.
-
-**Timeline**
-
-Klik op de date en dan verandert data. Timeline en kaart kan gecombineerd worden met elkaar. 
-
-**Bronnen:**
-
-* [Wpdatatables](https://wpdatatables.com/interactive-data-visualization/)
-* [Datapine](https://www.datapine.com/blog/best-data-visualizations/)
-* [Tableu](https://www.tableau.com/learn/articles/interactive-map-and-data-visualization-examples)
-* [Datalion](https://datalion.com/the-five-most-creative-music-visualizations/)
+Na het proberen van de API’s hierboven heb ik denk ik eindelijk een goede API gevonden. Ik ga de API gebruiken van [Spotify]( https://rapidapi.com/Glavier/api/spotify23/) die gemaakt is op Rapid API. 
