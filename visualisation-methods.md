@@ -3,18 +3,22 @@
 Ideeën voor interactie:
 
 **Scroll / Storytell**
+
 Hoe meer je gaat scrollen hoe dieper je in en verhaal komt over het onderwerp met de data. 
 Als je scrolt, worden acties getriggerd en komt er bijvoorbeeld een pop-up/overlay. 
 
 Voorbeeld: [South China Morning Post]( https://multimedia.scmp.com/infographics/culture/article/3183200/bamboo-scaffolding/index.html)
 
 **Kaart**
+
 Er zijn veel mogelijkheden met een kaart.
 
 **Timeline**
+
 Klik op de date en dan verandert data. Timeline en kaart kan gecombineerd worden met elkaar. 
 
-Bronnen:
+**Bronnen:**
+
 * [Wpdatatables](https://wpdatatables.com/interactive-data-visualization/)
 * [Datapine](https://www.datapine.com/blog/best-data-visualizations/)
 * [Tableu](https://www.tableau.com/learn/articles/interactive-map-and-data-visualization-examples)
