@@ -1,53 +1,35 @@
-# Public dataset
+# Visualisaiton
 
-Ik had op [Github]( https://github.com/public-apis/public-apis) gekeken naar openbare API’s. Er waren 3 onderwerpen die mij interessant leken. Daaruit heb ik gekeken naar verschillende API’s voor dat onderwerp (Niet alle API’s komen vanuit de Github Readme).
+## Visualisation 
 
-**Music**
+[Pinterest:]( https://nl.pinterest.com/xiaonanpols21/tech-track/)
 
-- JioSaavn
-- Last.fm
-- Spotify Web API
-- [Kpop]( https://rapidapi.com/thunderapi-thunderapi-default/api/k-pop)
-- [Face match]( https://rapidapi.com/c9dong/api/face-match/)
-- [Top 12 Music web API](https://www.programmableweb.com/news/12-top-music-apis-2021/brief/2021/07/09)
-- [Rapid Music API’s] (https://rapidapi.com/search/music)
+![vis-1](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/vis-1.png)
 
-**Food and drinks**
+![vis-2](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/vis-2.png)
 
--	Open Food facts
+## Metodes
 
-**Shopping**
+Ideeën voor interactie:
 
-nvt
+**Scroll / Storytell**
 
-Op Github van de openbare API’s heb ik de onderwerpen bekeken en de API’s gecheckt. De API’s die voor mij goed lijken is bij elk onderwerp neergezet. Op dit moment lukt het nog niet om de API te laten werken. De API van Kpop lukt wel maar dan krijg je alleen 1 member i.p.v meerdere members. 
+Hoe meer je gaat scrollen hoe dieper je in en verhaal komt over het onderwerp met de data. 
+Als je scrolt, worden acties getriggerd en komt er bijvoorbeeld een pop-up/overlay. 
 
-Na het proberen van de API’s hierboven heb ik denk ik eindelijk een goede API gevonden. Ik ga de API gebruiken van [Spotify]( https://rapidapi.com/Glavier/api/spotify23/) die gemaakt is op Rapid API. 
+Voorbeeld: [South China Morning Post]( https://multimedia.scmp.com/infographics/culture/article/3183200/bamboo-scaffolding/index.html)
 
-Ik heb nu een dataset met de Spotify API waarbij de Albums van de arties wordt weergegeven. En een overview van de artiest.
+**Kaart**
 
-```js
-const options = {
-	method: 'GET',
-	headers: {
-		'X-RapidAPI-Key': 'c20e05d39emsh51bf7509082730ep146d0cjsn622276aaec1a',
-		'X-RapidAPI-Host': 'spotify23.p.rapidapi.com'
-	}
-};
+Er zijn veel mogelijkheden met een kaart.
 
-// Album
-fetch('https://spotify23.p.rapidapi.com/artist_albums/?id=3Nrfpe0tUJi4K4DXYWgMUX&offset=0&limit=100', options)
-	.then(response => response.json())
-	.then(response => console.log(response))
-	.catch(err => console.error(err));
+**Timeline**
 
-// Overview
-fetch('https://spotify23.p.rapidapi.com/artist_overview/?id=3Nrfpe0tUJi4K4DXYWgMUX', options)
-	.then(response => response.json())
-	.then(response => console.log(response))
-	.catch(err => console.error(err));
-```
+Klik op de date en dan verandert data. Timeline en kaart kan gecombineerd worden met elkaar. 
 
-![data-1](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/data-1.png)
+**Bronnen:**
 
-![data-2](https://github.com/xiaonanpols21/tech-track-22-23/blob/api/images/wiki/data-1.png)
+* [Wpdatatables](https://wpdatatables.com/interactive-data-visualization/)
+* [Datapine](https://www.datapine.com/blog/best-data-visualizations/)
+* [Tableu](https://www.tableau.com/learn/articles/interactive-map-and-data-visualization-examples)
+* [Datalion](https://datalion.com/the-five-most-creative-music-visualizations/)
