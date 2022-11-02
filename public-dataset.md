@@ -1,11 +1,19 @@
 # Public dataset
 
-Ik had op [Github]( https://github.com/public-apis/public-apis) gekeken naar openbare API’s. Er waren 3 onderwerpen die mij interessant leken. 
+Ik had op [Github]( https://github.com/public-apis/public-apis) gekeken naar openbare API’s. Er waren 3 onderwerpen die mij interessant leken. Daaruit heb ik gekeken naar verschillende API’s voor dat onderwerp (Niet alle API’s komen vanuit de Github Readme).
+•	Music
+-	JioSaavn
+-	Last.fm
+-	Spotify Web API
+-	[Kpop]( https://rapidapi.com/thunderapi-thunderapi-default/api/k-pop)
+	[Face match]( https://rapidapi.com/c9dong/api/face-match/)
+-	[Top 12 Music web API](https://www.programmableweb.com/news/12-top-music-apis-2021/brief/2021/07/09)
+-	[Rapid Music API’s] (https://rapidapi.com/search/music)
+•	Food and drinks
+-	Open Food facts
+•	Shopping. 
 
-* Music
-* Food and drinks
-* Shopping. 
+Op Github van de openbare API’s heb ik de onderwerpen bekeken en de API’s gecheckt. De API’s die voor mij goed lijken is bij elk onderwerp neergezet. Op dit moment lukt het nog niet om de API te laten werken. De API van Kpop lukt wel maar dan krijg je alleen 1 member i.p.v meerdere members. 
 
-Ook had ik een openbare API gevonden over [Kpop]( https://rapidapi.com/thunderapi-thunderapi-default/api/k-pop). Ik wil graag verder met deze API voor mijn eindopdracht. Bijbehorende API: [Face match]( https://rapidapi.com/c9dong/api/face-match/)
+Na het proberen van de API’s hierboven heb ik denk ik eindelijk een goede API gevonden. Ik ga de API gebruiken van [Spotify]( https://rapidapi.com/Glavier/api/spotify23/) die gemaakt is op Rapid API. 
 
-Bij deze API staat de code al voor je klaar om te gebruiken. Ik heb de code geprobeerd in mijn repository. 
