@@ -33,8 +33,3 @@ Klik op de date en dan verandert data. Timeline en kaart kan gecombineerd worden
 * [Datapine](https://www.datapine.com/blog/best-data-visualizations/)
 * [Tableu](https://www.tableau.com/learn/articles/interactive-map-and-data-visualization-examples)
 * [Datalion](https://datalion.com/the-five-most-creative-music-visualizations/)
-
-## Concept
-
-Door deze data had ik het volgende bedacht voor eindopdracht:
-Tijdlijn met jaar van elk album. Links boven het aantal followers van Spotify. Dat cijfer wordt geanimeerd. 
