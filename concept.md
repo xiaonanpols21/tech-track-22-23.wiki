@@ -11,7 +11,7 @@ Tijdlijn met jaar van elk album. Links boven het aantal followers van Spotify. D
 
 ![vis-2](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/vis-2.png)
 
-![vis-3](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/vis-3.png)
+![vis-3](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/vis-3.jpg)
 
 ## Metodes
 
