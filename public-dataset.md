@@ -8,9 +8,9 @@ Ik had op [Github]( https://github.com/public-apis/public-apis) gekeken naar ope
 - Last.fm
 - Spotify Web API
 - [Kpop]( https://rapidapi.com/thunderapi-thunderapi-default/api/k-pop)
-- [Face match]( https://rapidapi.com/c9dong/api/face-match/)
+- [Face match](https://rapidapi.com/c9dong/api/face-match/)
 - [Top 12 Music web API](https://www.programmableweb.com/news/12-top-music-apis-2021/brief/2021/07/09)
-- [Rapid Music API’s] (https://rapidapi.com/search/music)
+- [Rapid Music API’s](https://rapidapi.com/search/music)
 
 **Food and drinks**
 
