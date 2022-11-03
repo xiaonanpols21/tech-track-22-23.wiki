@@ -3,6 +3,8 @@
 Door deze data had ik het volgende bedacht voor eindopdracht:
 Tijdlijn met jaar van elk album. Links boven het aantal followers van Spotify. Dat cijfer wordt geanimeerd. 
 
+![schets](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/schets.jpg)
+
 ## Visualisation 
 
 [Pinterest:]( https://nl.pinterest.com/xiaonanpols21/tech-track/)
