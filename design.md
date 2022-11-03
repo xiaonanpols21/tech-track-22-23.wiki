@@ -12,4 +12,4 @@ Ik koos voor de 2e en heb daarop mobiele versies gemaakt (zie [feedback](https:/
 
 Ik heb van de highfidelity een design gemaakt. Mij lijkt het leuk om een dark mode functie te hebbe maar ik zal kijken hoe ver ik kom. 
 
-![design-2](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/design-2.png)
+![design-2](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/desgin-2.png)
