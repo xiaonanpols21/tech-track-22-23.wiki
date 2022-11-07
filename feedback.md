@@ -3,6 +3,15 @@
 ## [Public dataset](https://github.com/xiaonanpols21/tech-track-22-23/wiki/public-dataset)
 Ik liet aan Laura de data zien die ik console logde. De data van BTS met hun albums. Laura vond het een goede dataset met veel info. Met de data kon ik goed op weg. 
 
+In de 2e week hielp Laura mij om data te showen op de website. Het probleem was dat ik niet specifiek genoeg aan het nesten was. Bijvoorbeeld:
+
+```js
+console.log(response.data.artist.visuals.gallery.items[0].sources[0].url);
+```
+
+## [Fetch](https://github.com/xiaonanpols21/tech-track-22-23/wiki/fetch)
+Ik heb 2 verschillende datasets. Robbert hielp mij om die op een goede manier te fetchen zodat ik al die 2 datasets kan gebruiken.
+
 ## [Design & Styling](https://github.com/xiaonanpols21/tech-track-22-23/wiki/design)
 Ik had een A/B Test gedaan van de 2 desktop highfidelity. Meerderheid vond de 2e beter van de eerste waardoor ik daarop verder ging met de mobiele versie. 
 
