@@ -1,6 +1,8 @@
 # Fetch
 
-Ik heb nu een dataset met de Spotify API waarbij de Albums van de artiest wordt weergegeven. En een overview van de artiest. Misschien zal er verder in het project data worden toegevoegd. Volgende stap met de data zou zijn om het op te schonen met de techniek die we hebben geleerd van week 1.
+Ik heb nu een dataset met de Spotify API waarbij de Albums van de artiest wordt weergegeven. En een overview van de artiest. Misschien zal er verder in het project data worden toegevoegd. 
+
+## Oude manier
 
 ```js
 const options = {
@@ -42,3 +44,18 @@ Artiest:
 - Stats monthly listeners
 - Stats top citisens
 - Visuals Gallery
+
+## Nieuwe manier
+
+De license voor Spotify Rapid API is verlopen. Ik heb de data van Overview en Albums daarvoor gekopieerd en geplaatst in een eigen Json file. Daarvan fetch ik nu. Robbert heeft mij geleerd hoe ik allebei de bestanden in 1 x ophaal. 
+
+```js
+const urls = ['./data/bts-albums.json', './data/bts-overview.json'];
+
+// Stackoverflow https://stackoverflow.com/questions/31710768/how-can-i-fetch-an-array-of-urls-with-promise-all
+Promise.all(urls.map(u=>fetch(u))).then(responses =>
+    Promise.all(responses.map(res => res.json()))
+).then(data => {
+	console.log(data);
+})
+```
