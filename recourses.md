@@ -1,1 +1,20 @@
-#
+# Recourses
+
+## Concept
+- https://multimedia.scmp.com/infographics/culture/article/3183200/bamboo-scaffolding/index.html
+- https://www.vecteezy.com/vector-art/131462-free-world-map-vector
+- https://wpdatatables.com/interactive-data-visualization/
+- https://www.datapine.com/blog/best-data-visualizations/
+- https://www.tableau.com/learn/articles/interactive-map-and-data-visualization-examples
+- https://datalion.com/the-five-most-creative-music-visualizations/
+
+## Public dataset
+- https://github.com/public-apis/public-apis
+- https://rapidapi.com/thunderapi-thunderapi-default/api/k-pop
+- https://rapidapi.com/c9dong/api/face-match/
+- https://www.programmableweb.com/news/12-top-music-apis-2021/brief/2021/07/09
+- https://rapidapi.com/search/music
+- https://rapidapi.com/Glavier/api/spotify23/
+
+## Main.js
+- https://stackoverflow.com/questions/31710768/how-can-i-fetch-an-array-of-urls-with-promise-all
