@@ -23,3 +23,4 @@
 ## Style.scss
 - https://www.youtube.com/watch?v=RfNjbfmNsX4&t=5s&ab_channel=Devtamin
 - https://cssgradient.io/
+- https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_hide_scrollbar_keep_func
