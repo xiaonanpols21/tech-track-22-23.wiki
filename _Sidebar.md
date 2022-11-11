@@ -10,4 +10,4 @@
 ## Metadata
 * [Feedback](https://github.com/xiaonanpols21/tech-track-22-23/wiki/feedback)
 * [Process](https://github.com/xiaonanpols21/tech-track-22-23/wiki/process)
-* [Recourses]()
+* [Recourses](https://github.com/xiaonanpols21/tech-track-22-23/wiki/recourses)
