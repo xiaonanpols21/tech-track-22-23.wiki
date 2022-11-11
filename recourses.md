@@ -19,3 +19,7 @@
 ## Main.js
 - https://stackoverflow.com/questions/31710768/how-can-i-fetch-an-array-of-urls-with-promise-all
 - https://www.youtube.com/watch?v=2IbRtjez6ag&t=316s&ab_channel=WebDevSimplified
+
+## Style.scss
+- https://www.youtube.com/watch?v=RfNjbfmNsX4&t=5s&ab_channel=Devtamin
+- https://cssgradient.io/
