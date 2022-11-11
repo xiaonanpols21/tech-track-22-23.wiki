@@ -16,4 +16,4 @@ Ik heb van de highfidelity een design gemaakt. Mij lijkt het leuk om een dark mo
 
 Ik heb een wereldkaart gemaakt die ik zal maken met D3. Op de kaart worden de top 5 cities weergegeven die het meest luisteren naar BTS. 
 
-![design-3](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/desgin-3.jpg)
+![design-3](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/design-3.jpg)
