@@ -26,25 +26,6 @@ fetch('https://spotify23.p.rapidapi.com/artist_overview/?id=3Nrfpe0tUJi4K4DXYWgM
 	.catch(err => console.error(err));
 ```
 
-![data-1](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/data-1.jpg)
-
-**Interessante variables**
-
-Albums:
-
-- Albums name
-- Albums year
-- Albums tracks
-
-Artiest:
-
-- Profile name
-- Profile playlist
-- Stats followers
-- Stats monthly listeners
-- Stats top citisens
-- Visuals Gallery
-
 ## Nieuwe manier
 
 De license voor Spotify Rapid API is verlopen. Ik heb de data van Overview en Albums daarvoor gekopieerd en geplaatst in een eigen Json file. Daarvan fetch ik nu. Robbert heeft mij geleerd hoe ik allebei de bestanden in 1 x ophaal. 
