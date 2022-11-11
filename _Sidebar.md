@@ -8,6 +8,7 @@
 * [Code](https://github.com/xiaonanpols21/tech-track-22-23/wiki/code)
 
 ## Metadata
+* [Sketchnotes](https://github.com/xiaonanpols21/tech-track-22-23/wiki/sketchnotes)
 * [Feedback](https://github.com/xiaonanpols21/tech-track-22-23/wiki/feedback)
 * [Process](https://github.com/xiaonanpols21/tech-track-22-23/wiki/process)
 * [Recourses](https://github.com/xiaonanpols21/tech-track-22-23/wiki/recourses)
