@@ -7,4 +7,7 @@ In week 1 heb ik verdere kennis opgedaan met JavaScript via Codecamp en heb ik g
 In week 2 begonnen we met ons eindopdracht. Ik had struggles om de data de fetchen via de front-end. Mijn neef hielp maar dat ging via de back-end. Ik had er niet veel aan, maar door hem wist ik wel de speicale ID van BTS op Spotify. Maar het is gelukt via Rapid API. Ik begon met het bedenken van de visualisatie en had een design gemaakt. Daarna begon ik hem te bouwen op de manier van de Internetstandaarden. 
 
 ## Week 3
-Data begon ik te showen op de website. Nowy had me geholpen met een forEach voor de albums. Ik had een design gemaakt voor de wereldkaart met: The top 5 most listened cities of BTS. 
+Data begon ik te showen op de website. Nowy had me geholpen met een forEach voor de albums. Ik had een design gemaakt voor de wereldkaart met: The top 5 most listened cities of BTS. Ik had de filter knoppen laten werken met behulp van Robbert.
+
+## Week 4
+Ik begon aan mijn wereld kaart met d3. 
