@@ -24,3 +24,6 @@
 - https://www.youtube.com/watch?v=RfNjbfmNsX4&t=5s&ab_channel=Devtamin
 - https://cssgradient.io/
 - https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_hide_scrollbar_keep_func
+
+## World.js
+- https://www.dashingd3js.com/d3-tutorial/using-the-svg-coordinate-space-with-d3-js
