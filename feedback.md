@@ -24,3 +24,5 @@ Nowy hielp mij om een forEach te maken om de albums te tonen met eigen data.
 Robbert had mij geholpen hoe ik de landen op de kaart zou moeten plaatsen. Ik zou het moeten doen met een Look up table. Andere woorden: Toevoegen aan je dataset met x en y coördinaten. 
 
 Met feedback sessie in week 3 vroeg ik hoe ik de coördinaten goed kon krijgen met de kaart ivm schalen. Ik hoefde alleen maar dezelfde viewport van de map svg te plaatsen op de data svg van de bolletjes. 
+
+Robbert heeft mij geholpen met hoe je tekst bij de bolletjes plaatst van de wereldkaart. 
