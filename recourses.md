@@ -7,6 +7,7 @@
 - https://www.datapine.com/blog/best-data-visualizations/
 - https://www.tableau.com/learn/articles/interactive-map-and-data-visualization-examples
 - https://datalion.com/the-five-most-creative-music-visualizations/
+- https://www.mockupworld.co/free/apple-devices-on-desk-mockup/
 
 ## Public dataset
 - https://github.com/public-apis/public-apis
