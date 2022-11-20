@@ -10,4 +10,4 @@ In week 2 begonnen we met ons eindopdracht. Ik had struggles om de data de fetch
 Data begon ik te showen op de website. Nowy had me geholpen met een forEach voor de albums. Ik had een design gemaakt voor de wereldkaart met: The top 5 most listened cities of BTS. Ik had de filter knoppen laten werken met behulp van Robbert.
 
 ## Week 4
-Ik begon aan mijn wereld kaart met d3. Ik heb een zero state gemaakt met een intro met animatie met Gsap. Muziek moet afspelen als je steeds de page refresht maar soms doet hij dat niet. Maar het is er wel. 
+Ik begon aan mijn wereld kaart met d3. Ik heb een zero state gemaakt met een intro met animatie met Gsap. Je kan hoveren met de d3 kaart.
