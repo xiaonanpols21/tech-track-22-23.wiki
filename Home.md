@@ -1,4 +1,4 @@
-![cover](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/cover.jpg)
+![cover](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/cover.jpg)
 
 Voor dit project heb ik een datavisualisatie gemaakt van de Albums van BTS. Hierbij heb ik de Spotify API gebruikt van Rapid API. Ook is er een wereldkaart waar de 5 steden opstaan die het meeste luisteren naar BTS.
 
