@@ -20,6 +20,8 @@ Ik heb 2 verschillende datasets. Robbert hielp mij om die op een goede manier te
 ## [Code](https://github.com/xiaonanpols21/tech-track-22-23/wiki/code)
 Nowy hielp mij om een forEach te maken om de albums te tonen met eigen data. 
 
+Robbert had mij geholpen met het importen en exporten van modules zodat mijn files netter worden.
+
 ## [D3]()
 Robbert had mij geholpen hoe ik de landen op de kaart zou moeten plaatsen. Ik zou het moeten doen met een Look up table. Andere woorden: Toevoegen aan je dataset met x en y coördinaten. 
 
