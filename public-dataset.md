@@ -47,4 +47,4 @@ Van de Spotify Rapid API had ik een ID in moeten voeren om de gegevens van BTS t
 
 ![data-1](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/data-1.jpg)
 
-De dataset van Artist Albums had ik moeten opschonen om er handig mee te kunnen werken. Zie [Code.](https://github.com/xiaonanpols21/tech-track-22-23/wiki/code)
+De dataset van Artist Albums had ik moeten opschonen om er handig mee te kunnen werken. Zie [Main.](https://github.com/xiaonanpols21/tech-track-22-23/wiki/main)
