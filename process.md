@@ -11,3 +11,6 @@ Data begon ik te showen op de website. Nowy had me geholpen met een forEach voor
 
 ## Week 4
 Ik begon aan mijn wereld kaart met d3. Ik heb een zero state gemaakt met een intro met animatie met Gsap. Je kan hoveren met de d3 kaart.
+
+## Week 5
+Er is gewerkt met import en export met de JavaScript om nettere files te hebben.
