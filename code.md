@@ -44,11 +44,11 @@ Urls is een variable die in de variables.js zit met de 2 links van de data. V st
 
 De data komt in een array met .map. De response is een json file. Als hij dat heeft gedaan, dan moet het volgende gebeuren met de data:
 
-Make albums
+**Make albums**
 
 Maak variable albums met een lege array. Selecteer de albums. Mijn dataset is heel erg nested dus daarom moet je diep navigeren. Je maakt dan een arrow functie en zegt: dat waar je naar toe heb ‘navigated’. Zet dat in de albums array. 
 
-Sort
+**Sort**
 
 De albums zijn ‘sorted’ van ‘present to debut’. Dus de nieuwste zie je op de page. Maar dat wil ik niet. Dus ik moet de data sorteren van oud naar nieuw. Dat doe je met de volgende code. Dezelfde code kan je ook gebruiken voor sorteren van a naar b of van b naar a. Maar omdat het is ‘sorted’ op jaar kan dat ook. 
 
