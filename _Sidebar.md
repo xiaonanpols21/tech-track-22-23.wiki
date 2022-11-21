@@ -7,6 +7,10 @@
 * [Fetch](https://github.com/xiaonanpols21/tech-track-22-23/wiki/fetch)
 * [Code](https://github.com/xiaonanpols21/tech-track-22-23/wiki/code)
 
+## Libraries
+* [D3]()
+* [Gsap]()
+
 ## Metadata
 * [Sketchnotes](https://github.com/xiaonanpols21/tech-track-22-23/wiki/sketchnotes)
 * [Feedback](https://github.com/xiaonanpols21/tech-track-22-23/wiki/feedback)
