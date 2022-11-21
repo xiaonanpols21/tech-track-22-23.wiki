@@ -7,7 +7,7 @@
 * [Fetch](https://github.com/xiaonanpols21/tech-track-22-23/wiki/fetch)
 
 ## Code
-* [Main.js]()
+* [Main.js](https://github.com/xiaonanpols21/tech-track-22-23/wiki/main)
 
 ## Libraries
 * [D3]()
