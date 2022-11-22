@@ -8,6 +8,7 @@
 
 ## Code
 * [Main.js](https://github.com/xiaonanpols21/tech-track-22-23/wiki/main)
+* [Functions.js](https://github.com/xiaonanpols21/tech-track-22-23/wiki/functions)
 
 ## Libraries
 * [D3]()
