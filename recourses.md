@@ -1,4 +1,4 @@
- # Recourses
+# Recourses
 
 ## Concept
 - https://multimedia.scmp.com/infographics/culture/article/3183200/bamboo-scaffolding/index.html
@@ -21,6 +21,8 @@
 - https://stackoverflow.com/questions/31710768/how-can-i-fetch-an-array-of-urls-with-promise-all
 - https://www.youtube.com/watch?v=2IbRtjez6ag&t=316s&ab_channel=WebDevSimplified
 - https://codepen.io/PointC/pen/WqKyye?editors=0010
+- https://codepen.io/bluelegion/pen/EyJyvx?editors=0010
+- https://d3-graph-gallery.com/graph/custom_legend.html
 
 ## Style.scss
 - https://www.youtube.com/watch?v=RfNjbfmNsX4&t=5s&ab_channel=Devtamin
