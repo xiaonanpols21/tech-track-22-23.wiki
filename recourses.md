@@ -23,6 +23,7 @@
 - https://codepen.io/PointC/pen/WqKyye?editors=0010
 - https://codepen.io/bluelegion/pen/EyJyvx?editors=0010
 - https://d3-graph-gallery.com/graph/custom_legend.html
+- https://stackoverflow.com/questions/51067921/javascript-count-key-value-pairs
 
 ## Style.scss
 - https://www.youtube.com/watch?v=RfNjbfmNsX4&t=5s&ab_channel=Devtamin
