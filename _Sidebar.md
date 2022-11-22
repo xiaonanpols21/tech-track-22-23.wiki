@@ -12,7 +12,7 @@
 * [World.js](https://github.com/xiaonanpols21/tech-track-22-23/wiki/world)
 
 ## Libraries
-* [D3]()
+* [D3](https://github.com/xiaonanpols21/tech-track-22-23/wiki/d3)
 * [Gsap]()
 
 ## Metadata
