@@ -13,7 +13,6 @@
 
 ## Libraries
 * [D3](https://github.com/xiaonanpols21/tech-track-22-23/wiki/d3)
-* [Gsap]()
 
 ## Metadata
 * [Sketchnotes](https://github.com/xiaonanpols21/tech-track-22-23/wiki/sketchnotes)
