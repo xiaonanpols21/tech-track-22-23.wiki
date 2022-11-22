@@ -87,3 +87,8 @@ function changeData(data, albums) {
 	});
 };
 ```
+In deze functie wordt de date getoond op de page. Dit zou ook kunnen zonder een functie, maar door de data van vorige alinea moet het wel in een functie.
+
+In de header staat basic data. Daarom wordt dat simpel gedaan met textContent. 
+
+Om alle albums te tonen wordt dat gedaan in een foreach. Albums pakt hij van vorige alinea. Doordat het al gesorteerd is van ‘debut to present’ wordt dat zo ook getoond met de foreach. Er moeten variables aangemaakt worden voor de juiste elementen. Met backticks en ${} kan zo de variables daar worden geplaatst. Doordat het een foreach is schrijf je dit 1 x op en doet hij dat voor al de albums. 
