@@ -25,6 +25,9 @@
 - https://d3-graph-gallery.com/graph/custom_legend.html
 - https://stackoverflow.com/questions/51067921/javascript-count-key-value-pairs
 
+## D3-main.js
+- https://codepen.io/pen
+
 ## Style.scss
 - https://www.youtube.com/watch?v=RfNjbfmNsX4&t=5s&ab_channel=Devtamin
 - https://cssgradient.io/
