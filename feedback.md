@@ -22,6 +22,8 @@ Nowy hielp mij om een forEach te maken om de albums te tonen met eigen data.
 
 Robbert had mij geholpen met het importen en exporten van modules zodat mijn files netter worden.
 
+Robbert had me geholpen met de animatie die niet zou afspelen als je op de arrow klikt van world.html
+
 ## [D3]()
 Robbert had mij geholpen hoe ik de landen op de kaart zou moeten plaatsen. Ik zou het moeten doen met een Look up table. Andere woorden: Toevoegen aan je dataset met x en y coördinaten. 
 
