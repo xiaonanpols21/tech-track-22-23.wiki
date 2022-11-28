@@ -13,6 +13,7 @@
 
 ## Libraries
 * [D3-world.js](https://github.com/xiaonanpols21/tech-track-22-23/wiki/d3)
+* [D3-main.js](https://github.com/xiaonanpols21/tech-track-22-23/wiki/d3-main)
 * [Gsap](https://github.com/xiaonanpols21/tech-track-22-23/wiki/gsap)
 
 ## Metadata
