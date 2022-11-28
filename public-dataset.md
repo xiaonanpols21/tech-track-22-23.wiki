@@ -43,7 +43,9 @@ Artiest:
 - Stats top citisens
 - Visuals Gallery
 
-Van de Spotify Rapid API had ik een ID in moeten voeren om de gegevens van BTS te krijgen. Ik wist de ID via mijn neef want hij hielp mij eerst. Voor mijn dataset heb ik de Artist Albums en Artist Overview gepakt van de variables. 
+Van de Spotify Rapid API had ik een ID in moeten voeren om de gegevens van BTS te krijgen. Ik wist de ID via mijn neef want hij hielp mij eerst. Voor mijn dataset heb ik de Artist Albums en Artist Overview gepakt van de variables. Hiermee doe ik iets met de albums en de top 5 cities die het meest luisteren naar BTS. 
+
+Ik heb deze gekozen omdat het mij interessant lijkt om te zien hoeveel albums er wordt geproduceerd per jaar. Ook lijkt het mij interessant welke 5 steden het meest luisteren naar BTS. Dan kan je zien wie de echte ARMY’s zijn. 
 
 ![data-1](https://github.com/xiaonanpols21/tech-track-22-23/blob/main/images/wiki/data-1.jpg)
 
