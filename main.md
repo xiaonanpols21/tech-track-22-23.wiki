@@ -27,10 +27,11 @@ Promise.all(v.urls.map(u=>fetch(u)))
 
 	// Sort from debut to present, Freecodecamp
 	function order(albums) {
-    	return albums.sort( (a, b) => {
+		return albums.sort( (a, b) => {
 			return a === b ? 0 : a < b ? 1 : -1;
 		});
-    }
+	}
+
 	console.log(order(albums));
 
 	console.log(data);
