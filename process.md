@@ -14,3 +14,6 @@ Ik begon aan mijn wereld kaart met d3. Ik heb een zero state gemaakt met een int
 
 ## Week 5
 Er is gewerkt met import en export met de JavaScript om nettere files te hebben. Er is een barchart toegevoegd van de albums en jaar. Als je op de arrow klikt van world.html zal de animatie van index.html niet afspelen. 
+
+## Week 6
+In de laatste week ben ik begonnen met deployen en heb ik mijn code proberen op te schonen naar meer de es6 i.p.v. es5. Ik heb de puntjes op de i gezet voor vrijdag. 
