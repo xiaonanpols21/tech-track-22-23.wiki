@@ -31,5 +31,5 @@ Met feedback sessie in week 3 vroeg ik hoe ik de coördinaten goed kon krijgen m
 
 Robbert heeft mij geholpen met hoe je tekst bij de bolletjes plaatst van de wereldkaart. 
 
-## [Vercel](https://github.com/xiaonanpols21/block-tech-v2/wiki/vercel)
+## [Vercel](https://github.com/xiaonanpols21/tech-track-22-23/wiki/vercel)
 Vincent had mij geholpen met het deployen want Vite pakt niet mijn json file en world.html
