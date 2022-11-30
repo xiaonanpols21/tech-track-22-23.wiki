@@ -16,6 +16,9 @@
 * [D3-main.js](https://github.com/xiaonanpols21/tech-track-22-23/wiki/d3-main)
 * [Gsap](https://github.com/xiaonanpols21/tech-track-22-23/wiki/gsap)
 
+## Deployment
+* [Vercel](https://github.com/xiaonanpols21/tech-track-22-23/wiki/vercel)
+
 ## Metadata
 * [Sketchnotes](https://github.com/xiaonanpols21/tech-track-22-23/wiki/sketchnotes)
 * [Feedback](https://github.com/xiaonanpols21/tech-track-22-23/wiki/feedback)
