@@ -34,9 +34,9 @@ De license voor Spotify Rapid API is verlopen. Ik heb de data van Overview en Al
 const urls = ['./data/bts-albums.json', './data/bts-overview.json'];
 
 // Stackoverflow https://stackoverflow.com/questions/31710768/how-can-i-fetch-an-array-of-urls-with-promise-all
-Promise.all(urls.map(u=>fetch(u))).then(responses =>
-    Promise.all(responses.map(res => res.json()))
-).then(data => {
+Promise.all(v.urls.map(u => fetch(u)))
+  .then(responses => Promise.all(responses.map((res) => res.json())))
+  .then(data => {
 	console.log(data);
 })
 ```
