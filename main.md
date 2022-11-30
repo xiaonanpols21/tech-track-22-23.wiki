@@ -14,10 +14,9 @@ import { html, thresholdScott } from 'd3';
 Hier wordt alles ingeladen. CSS wordt nu via JS ingeladen i.p.v de head in index.html. Ik maak gebruik van importeren en exporteren om mijn files netter te maken. Dan heb je niet van alles in 1 file. 
 
 ```js
-Promise.all(v.urls.map(u=>fetch(u)))
-.then(responses =>
-    Promise.all(responses.map(res => res.json()))
-).then(data => {
+Promise.all(v.urls.map(u => fetch(u)))
+  .then(responses => Promise.all(responses.map((res) => res.json())))
+  .then(data => {
 
 	// Make new array from only the Albums
 	const albums = [];
@@ -32,9 +31,6 @@ Promise.all(v.urls.map(u=>fetch(u)))
 		});
 	}
 
-	console.log(order(albums));
-
-	console.log(data);
 	changeData(data, albums);
 });
 ```
@@ -67,24 +63,22 @@ function changeData(data, albums) {
 	v.zeroImg.src =  data[1].data.artist.visuals.gallery.items[1].sources[0].url;
 
 	// ForEach Albums
-	albums.forEach((item) => {
+	albums.forEach(item => {
 		const albumImg = item.coverArt.sources[2].url;
 		const year = item.date.year;
 		const name = item.name;
 		const play = item.sharingInfo.shareUrl;
 
-		const html = 
-		`<article class="card" data-name="${year}">
-			<h2>${year}</h2>
-			<h3>${name}</h3>
-			<img src="${albumImg}" alt="${name}">
-			<a class="play" href="${play}" target="_blank"><i class="fa-solid fa-play"></i></a>
-		</article>`
-		v.main.insertAdjacentHTML("beforeend", html );
+		const html = `<article class="card" data-name="${year}">
+				<h2>${year}</h2>
+				<h3>${name}</h3>
+				<img src="${albumImg}" alt="${name}">
+				<a class="play" href="${play}" target="_blank"><i class="fa-solid fa-play"></i></a>
+			</article>`;
+		v.main.insertAdjacentHTML("beforeend", html);
 		// Web API, insertAdjacentHTML is om het te tonen in de main. Beforeend betekend: Before the end of the element (last child), W3Schools https://www.w3schools.com/jsref/met_node_insertadjacenthtml.asp
-		
+
 		func.addEvents(html);
-		
 	});
 };
 ```
