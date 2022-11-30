@@ -24,9 +24,12 @@ Robbert had mij geholpen met het importen en exporten van modules zodat mijn fil
 
 Robbert had me geholpen met de animatie die niet zou afspelen als je op de arrow klikt van world.html
 
-## [D3]()
+## [D3](https://github.com/xiaonanpols21/tech-track-22-23/wiki/d3)
 Robbert had mij geholpen hoe ik de landen op de kaart zou moeten plaatsen. Ik zou het moeten doen met een Look up table. Andere woorden: Toevoegen aan je dataset met x en y coördinaten. 
 
 Met feedback sessie in week 3 vroeg ik hoe ik de coördinaten goed kon krijgen met de kaart ivm schalen. Ik hoefde alleen maar dezelfde viewport van de map svg te plaatsen op de data svg van de bolletjes. 
 
 Robbert heeft mij geholpen met hoe je tekst bij de bolletjes plaatst van de wereldkaart. 
+
+## [Vercel](https://github.com/xiaonanpols21/block-tech-v2/wiki/vercel)
+Vincent had mij geholpen met het deployen want Vite pakt niet mijn json file en world.html
