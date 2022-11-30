@@ -36,3 +36,6 @@
 ## World.js
 - https://www.dashingd3js.com/d3-tutorial/using-the-svg-coordinate-space-with-d3-js
 - https://codepen.io/vijnv/pen/RwJKBeO?editors=1010
+
+## Vite.config.js
+- https://vitejs.dev/guide/build.html#multi-page-app
